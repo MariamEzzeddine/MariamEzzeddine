@@ -5,7 +5,6 @@
 🎓 Mathematics graduate with a Master's in Data Science, turned AI engineer  
 🐍 Working with Python, LangChain and LLMs  
 🌱 Always learning and exploring new areas of AI  
-🌍 Open to junior AI engineer roles in Lebanon or remote
 
 ## 🚀 What I've built
 
