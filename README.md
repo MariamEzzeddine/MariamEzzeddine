@@ -1,3 +1,19 @@
-👋 Hi, I’m Mariam Ezzeddine 
-🤖 I’m currently working on AI projects
-📫 How to reach me: ezzeddinemariam14@gmail.com
+# 👋 Hey, I'm Mariam!
+
+### 🤖 I build AI agents that use tools, search documents and get things done
+
+🎓 Mathematics graduate turned AI engineer  
+🐍 Working with Python, LangChain and local LLMs  
+🌍 Open to junior AI engineer roles in Lebanon or remote
+
+## 🚀 What I've built
+
+| Project | What it does | Built with |
+|---|---|---|
+| 💼 [HR Assistant](https://github.com/MariamEzzeddine/hr-assistant) | Handles HR requests by calling tools | LangChain, Gradio |
+| 📄 [RAG Resume Screener](https://github.com/MariamEzzeddine/rag-resume-screener) | Answers questions about resumes | RAG, Ollama |
+| 👷 [Hard Hat Detection](https://github.com/MariamEzzeddine/hard-hat-detection-yolo) | Spots hard hats in images | YOLO |
+
+## 📬 Let's connect
+
+🌐 [Portfolio](https://mariamezzeddine.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/mariam-ezzeddine1) · ✉️ [Email](mailto:ezzeddinemariam14@gmail.com)
