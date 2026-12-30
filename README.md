@@ -3,7 +3,7 @@
 ### 🤖 I build AI agents that use tools, search documents and get things done
 
 🎓 Mathematics graduate turned AI engineer  
-🐍 Working with Python, LangChain and local LLMs  
+🐍 Working with Python, LangChain and LLMs  
 🌱 Always learning and exploring new areas of AI  
 🌍 Open to junior AI engineer roles in Lebanon or remote
 
