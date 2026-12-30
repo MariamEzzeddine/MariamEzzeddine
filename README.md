@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Mariam!
 
-### 🤖 AI Engineer building intelligent applications with LLMs, agents and computer vision
+### 🤖 AI Engineer | LLMs, Agentic AI and Computer Vision
 
 🎓 Mathematics graduate turned AI engineer  
 🐍 Working with Python, LangChain and LLMs  
