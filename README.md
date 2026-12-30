@@ -1,6 +1,6 @@
 # 👋 Hey, I'm Mariam!
 
-### 🤖 I build AI agents that use tools, search documents and get things done
+### 🤖 AI Engineer building intelligent applications with LLMs, agents and computer vision
 
 🎓 Mathematics graduate turned AI engineer  
 🐍 Working with Python, LangChain and LLMs  
